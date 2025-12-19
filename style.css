@@ -1,0 +1,263 @@
+body {
+    margin: 0;
+    padding: 20px;
+    background: rgb(181, 197, 247);
+    font-family: ArialBlack;
+}
+
+.kotak-isi {
+  width: 1000px;
+  height: 1100px;
+  position: relative;
+  top: 100px;
+  left: 100px;
+  border-radius: 50px;
+  background-color: rgb(255, 255, 255);
+
+}
+
+.kotak-panjang {
+  width: 1285px;
+  height: 230px;
+  position: relative;
+  top: -1000px;
+  left: -30px;
+  border-radius: 0px;
+  background-color: rgb(224, 188, 158);
+}
+
+.foto-box {
+    position: absolute;
+    top: 140px;
+    left: 200px;
+}
+
+.foto-box img {
+    width: 180px;
+    height: 180px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #ffffff;
+}
+
+.foto-profil{
+  width:50px;
+  height:50px;
+  border-radius:50%;
+  object-fit:cover;
+  border:4px solid #ffffff;
+  display:block;
+  position: relative;
+  left:200px;
+  top:500px;
+}
+
+.nama {
+  width: 500px;
+  height: 100px;
+  position: relative;
+  left: 500px;
+  top: -1200px;
+  color: black;
+  font-size: 40px;
+  font-family: "Open Sans",sans-serif;
+}
+
+.kotak-satu {
+  width: 500px;
+  height: 0px;
+  position: relative;
+  top: -1330px;
+  left: 470px;
+  border-color: black;
+  border: solid 2px;
+  background-color: transparent;
+}
+
+.kotak-dua {
+  width: 500px;
+  height: 0px;
+  position: relative;
+  top: -1210px;
+  left: 470px;
+  border-color: black;
+  border: solid 2px;
+  background-color: transparent;
+}
+
+.biodata {
+    width: 700px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    padding: 15px;
+    position: relative;
+    top: -1100px;
+    left: 250px;
+    font-family:"arial",sans-serif;
+    background-color: transparent;
+}
+
+.biodata h2 {
+    margin-top: 0;
+    font-size: 10px;
+    text-align: center;
+    font-family:"arial",sans-serif;
+}
+
+.biodata-table {
+    width: 140%;
+    font-size: 15px;
+}
+
+.biodata-table td {
+    padding: 5px 0;
+}
+
+.judul-data-pribadi {
+  width: 600px;
+  height: 100px;
+  position: relative;
+  left: 150px;
+  top: -1425px;
+  font-size: 20px;
+  color: black;
+  font-family: "Open Sans",sans-serif;
+}
+
+.garis-satu {
+  width: 670px;
+  height: 0px;
+  border: solid 2px;
+  border-color: black;
+  position: relative;
+  top: -1505px;
+  left: 360px;
+}
+
+.lingkaran-satu {
+  width: 25px;
+  height: 25px;
+  position: relative;
+  top: -1519px;
+  left: 1030px;
+  border-radius: 50px;
+  background-color: black;
+}
+
+.pendidikan {
+    width: 700px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    padding: 15px;
+    position: relative;
+    top: -1200px;
+    left: 250px;
+    font-family:"arial",sans-serif;
+    background-color: transparent;
+}
+
+.pendidikan h2 {
+    margin-top: 0;
+    font-size: 10px;
+    text-align: center;
+    font-family:"Open Sans",sans-serif;
+}
+
+.pendidikan-table {
+    width: 100%;
+    font-size: 15px;
+}
+
+.pendidikan-table td {
+    padding: 5px 0;
+}
+
+.judul-pendidikan {
+  width: 600px;
+  height: 100px;
+  position: relative;
+  left: 150px;
+  top: -1425px;
+  font-size: 20px;
+  color: black;
+  font-family: "Open Sans",sans-serif;
+}
+
+.garis-dua {
+  width: 685px;
+  height: 0px;
+  border: solid 2px;
+  border-color: black;
+  position: relative;
+  top: -1501px;
+  left: 345px;
+}
+
+.lingkaran-dua {
+  width: 25px;
+  height: 25px;
+  position: relative;
+  top: -1515px;
+  left: 1030px;
+  border-radius: 50px;
+  background-color: black;
+}
+
+.hobi {
+    width: 700px;
+    border: 2px solid transparent;
+    border-radius: 10px;
+    padding: 15px;
+    position: relative;
+    top: -1300px;
+    left: 250px;
+    font-family:"arial",sans-serif;
+    background-color: transparent;
+}
+
+.hobi h2 {
+    margin-top: 0;
+    font-size: 10px;
+    text-align: center;
+    font-family:"Open Sans",sans-serif;
+}
+
+.hobi-table {
+    width: 100%;
+    font-size: 15px;
+}
+
+.hobi-table td {
+    padding: 5px 0;
+}
+
+.judul-hobi {
+  width: 600px;
+  height: 100px;
+  position: relative;
+  left: 150px;
+  top: -1455px;
+  font-size: 20px;
+  color: black;
+  font-family: "Open Sans",sans-serif;
+}
+
+.garis-tiga {
+  width: 790px;
+  height: 0px;
+  border: solid 2px;
+  border-color: black;
+  position: relative;
+  top: -1531px;
+  left: 240px;
+}
+
+.lingkaran-tiga {
+  width: 25px;
+  height: 25px;
+  position: relative;
+  top: -1545px;
+  left: 1030px;
+  border-radius: 50px;
+  background-color: black;
+}
